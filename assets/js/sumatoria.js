@@ -30,4 +30,4 @@ const miSuma = new Sumatoria(numeroAleatorio);
  * no a la instancia de la clase, resultando en un acumulado "NaN".
  * Solución esperada: usar un arrow function () => miSuma.sumar() o .bind()
  */
-document.getElementById('btnSumar').addEventListener('click', miSuma.sumar);
+document.getElementById('btnSumar').addEventListener('click', () => miSuma.sumar());

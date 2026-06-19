@@ -10,18 +10,13 @@ class ProductoSony {
     this.categoria = categoria;
   }
 
-  /**
-   * ⚠️ FALLO INTENCIONAL: Se omitió 'this.' al llamar a la variable precio.
-   * Esto lanzará un ReferenceError: precio is not defined cuando se ejecute el método.
-   */
   mostrarInformacion() {
-    console.log(`[${this.categoria}] ${this.nombre} | Modelo: ${this.modelo} | Precio: $${precio}`);
+    console.log(`Producto: ${this.nombre}`);
+    console.log(`Precio: $${this.precio}`);
+    console.log(`Categoría: ${this.categoria}`);
   }
 }
 
-/**
- * CLASES HIJAS POR CATEGORÍA
- */
 class Televisor extends ProductoSony {
   constructor(nombre, modelo, precio, pulgadas, resolucion) {
     super(nombre, modelo, precio, "Televisores");
